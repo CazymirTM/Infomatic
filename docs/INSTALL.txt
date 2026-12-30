@@ -1,0 +1,39 @@
+Infomatic - useful details on the HUD for Scrap Mechanic Survival
+=================================================================
+
+Made for Scrap Mechanic 1.1 (Steam, Windows 64-bit).
+REQUIRES SMLoader 1.6.2 or newer: https://github.com/CazymirTM/SMLoader
+
+INSTALL
+-------
+1. Install SMLoader first (see its README).
+2. Open your game folder:
+   Steam -> right-click Scrap Mechanic -> Manage -> Browse local files.
+3. Copy the  SMLoader  folder from this zip into the game folder and allow it
+   to merge with the existing SMLoader folder. It adds:
+     SMLoader\mods\Infomatic.dll
+4. Load a Survival world.
+
+USE
+---
+- The overlay is on from the start. Look at chests, machines, crops, trees,
+  rocks and robots to see their details.
+- N opens the Infomatic window: waypoints, raid calculator, statistics and
+  settings. Esc closes it.
+- Keys: pause menu > MODS > Infomatic.
+
+GOOD TO KNOW
+------------
+- Co-op has not been tested. The host needs Infomatic too.
+- Back up your world before trying any mod.
+
+UNINSTALL
+---------
+Delete  SMLoader\mods\Infomatic.dll . Settings are in  SMLoader\data\infomatic .
+
+LICENCE
+-------
+Infomatic is closed-source freeware (c) 2026 CeZeY22: free to use, but no
+re-uploads, modified versions or reverse engineering. See LICENSE.
+
+Not affiliated with or endorsed by Axolot Games.

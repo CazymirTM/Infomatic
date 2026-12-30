@@ -100,7 +100,6 @@ Infomatic is **closed-source freeware**: free to use, but no re-uploads, modifie
 versions or reverse engineering. See [LICENSE](LICENSE). Please share the link to
 this page instead of the zip.
 
-Made with the help of AI (Claude Code for the code and texts). The pictures are real
-in-game screenshots.
+Made with the help of AI/AI Assisted
 
 *Not affiliated with or endorsed by Axolot Games.*
